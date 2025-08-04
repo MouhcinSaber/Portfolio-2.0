@@ -1,0 +1,281 @@
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+header {
+    font-family: 'Tw Cen MT', fantasy;
+    font-style: unset;
+    font-size: xx-large;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    margin: 20px;
+}
+
+.bgr {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('../assets/Background.jpg');
+    background-size: cover;
+    background-position: center;
+    filter: blur(1px);
+    z-index: -1;
+}
+
+/*Navbar style*/
+nav ul {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    padding: 20px;
+    margin: 0%;
+    border-radius: 20px;
+    align-content: space-between;
+    justify-content: center;
+    align-items: center;
+}
+
+nav ul li {
+    margin-inline: 60px;
+}
+
+nav ul li a {
+    color: #9e2808dd;
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+nav ul li:hover a {
+    color: rgb(255, 72, 27);
+    text-shadow: 0px 0px 10px rgb(70, 22, 0);
+}
+
+/*HeroPage style*/
+.Hp {
+    font-family: 'Tw Cen MT', fantasy;
+    font-size: 70px;
+    margin: 80px;
+    padding: 50px;
+    color: #433a00;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.4);
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.Hp:hover {
+    color: #9e2808dd;
+    text-shadow: 0 4px 8px rgba(0, 0, 0, 0.42);
+}
+
+
+/*FollowMe Button*/
+.flm {
+    background-color: rgba(63, 53, 48, 0);
+    padding: 12px 100px;
+    margin: 80px auto 100px auto;
+    border-radius: 30px;
+    width: fit-content;
+    transition: background-color 0.3s, transform 0.3s, box-shadow 0.3s;
+}
+
+.flm:hover {
+    background-color: #411104dd;
+    transform: scale(1.05);
+    box-shadow: 0 0px 8px rgb(0, 0, 0);
+}
+
+.flm a {
+    position: relative;
+    display: inline-block;
+    text-align: center;
+    font-size: 40px;
+    color: #9e2808dd;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.flm:hover a {
+    color: rgb(255, 72, 27);
+}
+
+.flm a::after {
+    content: "@Mouhcin.Saber";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: rgb(255, 72, 27);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    text-shadow: 0 4px 8px rgba(92, 34, 10, 0.626);
+    pointer-events: none;
+    white-space: nowrap;
+}
+
+.flm:hover a::after {
+    opacity: 1;
+}
+
+.flm:hover a::before {
+    content: "";
+    opacity: 0;
+}
+
+.flm:hover a {
+    color: transparent;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+
+/*Section content style*/
+section {
+    display: flex;
+    flex-direction: column;
+    justify-content: right;
+    background-color: rgba(116, 117, 65, 0.199);
+    font-family: 'Tw Cen MT', fantasy;
+    font-size: x-large;
+    color: white;
+    padding: 20px;
+    padding-inline: 20vh;
+    margin: 30px;
+    gap: 2px;
+    border-radius: 10px;
+    width: 400px;
+    background-position: center;
+}
+
+section:hover {
+    background-color: rgba(24, 23, 3, 0.9);
+    transform: scale(1.05);
+    transition: transform 0.3s;
+    box-shadow: 0 0px 8px rgba(0, 0, 0, 0.42);
+}
+
+section:hover h2 {
+    color: #ffd700;
+    text-shadow: 0 0px 16px rgba(0, 0, 0, 0.42);
+    transition: transform 0.3s;
+    transition: color 0.3s ease;
+}
+
+.title {
+    color: #433a00;
+    font-size: xxx-large;
+    text-align: center;
+    text-shadow: 0 4px 8px rgba(255, 255, 255, 0.034);
+    font-family: 'Tw Cen MT', fantasy;
+}
+
+section:hover .here {
+    color: rgb(255, 72, 27);
+    text-shadow: 0px 0px 20px rgb(70, 22, 0);
+    transition: color 0.1s ease;
+}
+
+.send:hover {
+    color: rgb(255, 72, 27);
+    background-color: #c8b696;
+    text-shadow: 0px 0px 20px rgb(70, 22, 0);
+    transition: color 0.1s ease;
+}
+
+
+
+
+.Display {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+.forminput {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-size: xx-large;
+    font-family: 'Tw Cen MT', fantasy;
+    align-items: center;
+    height: 50px;
+    border-radius: 10px;
+}
+
+.formmsg {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-size: x-large;
+    font-family: 'Tw Cen MT', fantasy;
+    align-items: center;
+    height: 120px;
+    border-radius: 10px;
+}
+
+
+
+.here {
+    color: #433a00;
+}
+
+.send {
+    font-family: 'Tw Cen MT', fantasy;
+    font-size: x-large;
+    color: #000000;
+    background-color: rgb(224, 224, 224);
+    border-radius: 10px;
+    height: 50px;
+}
+
+
+/*Icons Social networks*/
+.social-icons {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: left;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.social-icons li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: color 0.3s ease;
+}
+
+.social-icons li a:hover {
+    color: #ffd700;
+}
+
+.social-icons i {
+    font-size: 24px;
+}
+
+
+
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin: 15px;
+    background-color: #3030301e;
+    color: rgba(0, 0, 0, 0.737);
+    border-radius: 21px;
+    font-family: 'Tw Cen MT', fantasy;
+}
